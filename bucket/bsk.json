@@ -1,0 +1,37 @@
+{
+    "version": "0.6.0",
+    "description": "腾讯 BrowserSkill 命令行工具（bsk）：把本机 Chrome/Edge 交给 AI Agent 操作，内置后台 daemon",
+    "homepage": "https://browserskill.weixin.qq.com/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.6.0/bsk-v0.6.0-x86_64-pc-windows-msvc.zip",
+            "hash": "0eced2d87fc33a9abb072544eb983d5155f6ab3a81bcd78c10f3ad07bf0d4541"
+        }
+    },
+    "bin": "bsk.exe",
+    "env_set": {
+        "BSK_AUTO_UPDATE": "off"
+    },
+    "notes": [
+        "daemon 默认随 CLI 自动启动，运行时数据在 %USERPROFILE%\\.bsk（卸载不删除）。",
+        "已通过 BSK_AUTO_UPDATE=off 关闭 daemon 自动升级，版本统一交给 scoop 管理；请勿执行 'bsk update'，否则二进制会脱离 scoop 的版本记录。",
+        "浏览器扩展需自行安装：Edge Add-ons 搜 BrowserSkill（或 Chrome Web Store），CLI 装完后运行 'bsk doctor' 检查连接。",
+        "本包装的是 CLI，不包含 AI 技能文件（可用 'bsk install-skill --harness <id>' 另行安装）。"
+    ],
+    "checkver": {
+        "url": "https://github.com/Tencent/BrowserSkill/releases/latest/download/version.json",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v$version/bsk-v$version-x86_64-pc-windows-msvc.zip",
+                "hash": {
+                    "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v$version/version.json",
+                    "jsonpath": "$.assets['windows-x64'].sha256"
+                }
+            }
+        }
+    }
+}
