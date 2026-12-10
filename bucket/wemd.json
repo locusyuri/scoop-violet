@@ -1,10 +1,10 @@
 {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "description": "更优雅的 Markdown 公众号排版工具",
     "homepage": "https://wemd.app",
     "license": "MIT",
-    "url": "https://github.com/tenngoxars/WeMD/releases/download/v2.0.0/WeMD_2.0.0_x64-setup.exe#/dl.7z",
-    "hash": "bd9451b24ddafe3e9538db41f7d449692cb5e01ff31bed17a81b36cd7694ee66",
+    "url": "https://github.com/tenngoxars/WeMD/releases/download/v2.1.0/WeMD_2.1.0_x64-setup.exe#/dl.7z",
+    "hash": "dda4a055f054d3b583ded10aa36dc94482b55a293a0faa7bee2dba84806b2275",
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse",
     "bin": [
         [
