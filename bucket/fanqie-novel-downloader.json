@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.12-1624-r916",
+    "version": "2026.12.13-351-r917",
     "description": "番茄小说下载器 | 免费番茄小说转TXT/EPUB GUI工具，支持Windows/macOS/Linux/android | Fanqie Novel Downloader",
     "homepage": "https://github.com/POf-L/Fanqie-novel-Downloader",
     "license": {
@@ -7,12 +7,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-1624-r916/FanqieNovelDownloader-tauri-windows-x64-setup.exe#/dl.7z",
-            "hash": "9986b2d702699f0c16caf3319f068008460c77d17ac302ba7984010421ea9e19"
+            "url": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.13-351-r917/FanqieNovelDownloader-tauri-windows-x64-setup.exe#/dl.7z",
+            "hash": "149fac29d0956d90a082fabe86aca7b479069717d00968c742c28930ddbf8351"
         },
         "arm64": {
-            "url": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.12-1624-r916/FanqieNovelDownloader-tauri-windows-arm64-setup.exe#/dl.7z",
-            "hash": "4900fd8c3c69fba13754be9e67fd5dcc3aada11ec3ba25464e37f0a8d5e0814f"
+            "url": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2026.12.13-351-r917/FanqieNovelDownloader-tauri-windows-arm64-setup.exe#/dl.7z",
+            "hash": "d3716a87e832592ec6537c944fd6fed3e0df6f4a18e20a7f3d9ba2ef72a6f1f3"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse",
