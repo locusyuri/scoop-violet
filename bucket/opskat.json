@@ -1,13 +1,13 @@
 {
-    "version": "1.16.0",
+    "version": "1.17.0",
     "description": "AI 驱动的运维资产管理平台，支持 SSH/RDP/VNC/数据库/K8s/Redis 等 80+ 资产类型",
     "homepage": "https://github.com/opskat/opskat",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/opskat/opskat/releases/download/v1.16.0/opskat-v1.16.0-windows-amd64-portable.zip",
-            "hash": "c0a0c093b8d72ef9dd3fc158198e896a1e3bca3f04f59161209ec0c1220e1a4e",
-            "extract_dir": "opskat-v1.16.0-windows-amd64"
+            "url": "https://github.com/opskat/opskat/releases/download/v1.17.0/opskat-v1.17.0-windows-amd64-portable.zip",
+            "hash": "e5e3c2f4b0b0434e224e9eca0f32e518f758f824932657a4e48474bce0c14777",
+            "extract_dir": "opskat-v1.17.0-windows-amd64"
         }
     },
     "bin": [
