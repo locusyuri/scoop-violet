@@ -1,12 +1,12 @@
 {
-    "version": "0.7.0",
+    "version": "0.7.1",
     "description": "腾讯 BrowserSkill 命令行工具（bsk）：把本机 Chrome/Edge 交给 AI Agent 操作，内置后台 daemon",
     "homepage": "https://browserskill.weixin.qq.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.0/bsk-v0.7.0-x86_64-pc-windows-msvc.zip",
-            "hash": "5ca15c72e9bd797e2e548a25bbe3ff475cadc4a6eaee46a0eb5360bfc961c249"
+            "url": "https://github.com/Tencent/BrowserSkill/releases/download/cli-v0.7.1/bsk-v0.7.1-x86_64-pc-windows-msvc.zip",
+            "hash": "d03b674b8051bf9fb20419030600d53dbf1efa46ea4bdbf2291e44b6c53ec7a2"
         }
     },
     "bin": "bsk.exe",
