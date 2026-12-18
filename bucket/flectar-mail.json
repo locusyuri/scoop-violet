@@ -1,0 +1,49 @@
+{
+    "version": "0.1.0-beta.1",
+    "description": "快速、轻量的原生邮件客户端（同时支持日历与联系人）",
+    "homepage": "https://flectar.com/mail",
+    "license": "AGPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-x64.zip",
+            "hash": "09633f32face040c93747273fdf83602b3d3fd1f57a2e0acd4cf57e8ef090c6f"
+        },
+        "arm64": {
+            "url": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-windows-arm64.zip",
+            "hash": "9f86916282adfa56f3cac5f0244b693acd5eb0637cf8805ad9a60149a1e43efa"
+        }
+    },
+    "bin": "flectar-mail.exe",
+    "shortcuts": [
+        [
+            "flectar-mail.exe",
+            "Flectar Mail"
+        ]
+    ],
+    "notes": [
+        "Flectar Mail 目前仅有预发布版（alpha/beta），尚无稳定版；本清单使用最新 v0.1.0-beta.1。",
+        "用户数据保存在 %APPDATA%\\flectar-mail（无法由 scoop persist，卸载时不删除）。",
+        "便携版会检查 GitHub 上的新版本，版本更新请优先用 'scoop update flectar-mail' 管理。"
+    ],
+    "checkver": {
+        "github": "flectar/mail"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/flectar/mail/releases/download/v$version/flectar-mail-$version-windows-x64.zip",
+                "hash": {
+                    "url": "https://github.com/flectar/mail/releases/download/v$version/SHA256SUMS",
+                    "regex": "([a-f0-9]{64})\\s+flectar-mail-$version-windows-x64\\.zip"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/flectar/mail/releases/download/v$version/flectar-mail-$version-windows-arm64.zip",
+                "hash": {
+                    "url": "https://github.com/flectar/mail/releases/download/v$version/SHA256SUMS",
+                    "regex": "([a-f0-9]{64})\\s+flectar-mail-$version-windows-arm64\\.zip"
+                }
+            }
+        }
+    }
+}
